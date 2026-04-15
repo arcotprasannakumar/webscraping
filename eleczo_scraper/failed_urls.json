@@ -1,0 +1,6 @@
+[
+  {
+    "url": "https://www.eleczo.com/anchor-woods-2-module-5-step-100-w-fan-regulator-91865-black.html",
+    "error": "Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.eleczo.com/anchor-woods-2-module-5-step-100-w-fan-regulator-91865-black.html\", waiting until \"domcontentloaded\"\n"
+  }
+]
